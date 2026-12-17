@@ -1,4 +1,4 @@
-FROM hub.osg-htc.org/osg-htc/ospool-ep:26-development
+FROM hub.osg-htc.org/osg-htc/ospool-ep:latest
 
 COPY graceful.patch /
 RUN  cd / && \
